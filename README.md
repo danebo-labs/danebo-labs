@@ -7,7 +7,7 @@ apply artificial intelligence, and connect systems so the work can run.
 
 ## Product
 
-### Danebo — field diagnostic companion for elevator technicians
+### Danebo Vertical — field diagnostic companion for elevator technicians
 
 A technician on site describes a fault by voice or text, or sends a photo of
 the board or display. Danebo follows the diagnosis one turn at a time,
